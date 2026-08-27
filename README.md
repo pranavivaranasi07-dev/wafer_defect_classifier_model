@@ -5,6 +5,7 @@
 **Team:** Flip Flop Squad  
 **Institution:** Indian Institute of Information Technology Dharwad  
 **Team Leader:** Raksha S (25bda092@iiitdwd.ac.in)
+**Team Member:** V.Pranavi (25bcs190@iiitdwd.ac.in)
 
 ---
 
